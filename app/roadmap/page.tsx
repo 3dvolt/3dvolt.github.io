@@ -1,16 +1,11 @@
-import { SceneWrapper } from '@/components/scene-wrapper'
-import { RoadmapContent } from '@/components/roadmap-content'
-import { Nav } from '@/components/nav'
+import type { Metadata } from 'next'
+import { ProjectsPage } from '@/components/projects-page'
 
-export default function RoadmapPage() {
-  return (
-    <>
-      <SceneWrapper />
-      <div className="relative z-10">
-        <Nav />
-        <RoadmapContent />
-      </div>
-    </>
-  )
+export const metadata: Metadata = {
+  title: 'Projects',
+  description: 'Devices, platforms and AI products built by Diego V. since 2018.',
 }
 
+export default function Page() {
+  return <ProjectsPage />
+}
